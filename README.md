@@ -1,5 +1,7 @@
 # Projeto BI Dashboard | Antigravity 🚀📊
 
+![Dashboard BI Antigravity](./dashboard_preview.png)
+
 Um painel de Inteligência de Negócios (Business Intelligence) tático e educacional construído em React + Vite. Projetado para funcionar com uma robusta processação nativa através de navegador, dispensando arquiteturas excessivamente complexas de banco de dados para permitir estudos focados em Front-end, Tratamento de Matrizes Dimensionais e criação de Dashboards de alta fidelidade visual (Visão C-Level).
 
 ---
